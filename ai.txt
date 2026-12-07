@@ -1,0 +1,13 @@
+# ai.txt for this repository
+# This repository is NOT open for AI scraping, indexing, cataloguing, training, or relisting.
+# The only permitted automated use is a user's own AI assistant reading it to install,
+# run or update these plugins for that user. Full terms: LICENSE.
+
+User-Agent: *
+Disallow: /
+
+# Not permitted:
+# - training, fine-tuning or evaluating AI / machine learning models
+# - building datasets, embeddings or retrieval indexes
+# - indexing, cataloguing or inventorying for skill, agent or plugin marketplaces or directories
+# - republishing, repackaging or relisting any part of this repository

@@ -1,0 +1,18 @@
+{
+  "name": "python-setup",
+  "version": "1.0.0",
+  "description": "Makes sure a proper, system-wide Python 3 is installed on Mac or Windows (and installs it if missing), so any skill that needs Python just works.",
+  "author": {
+    "name": "JannieSA",
+    "url": "https://github.com/JannieSA"
+  },
+  "homepage": "https://github.com/JannieSA/Claude-Skills/tree/main/python-setup",
+  "repository": "https://github.com/JannieSA/Claude-Skills",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "python",
+    "setup",
+    "windows",
+    "mac"
+  ]
+}

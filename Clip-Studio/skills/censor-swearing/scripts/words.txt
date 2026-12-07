@@ -1,0 +1,27 @@
+# Words to censor, one per line. "word*" also catches longer forms (fucking, shitty).
+# Add or remove lines to taste; --add / --skip change it for one run.
+fuck*
+motherfuck*
+shit*
+bullshit*
+bitch*
+cunt*
+asshole*
+arsehole*
+bastard*
+dick
+dickhead*
+cock
+cocks
+prick*
+piss
+pissed
+twat*
+wanker*
+whore*
+slut*
+goddamn*
+# Afrikaans
+fok*
+poes*
+kak

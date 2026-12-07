@@ -1,0 +1,20 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "JannieSA",
+    "url": "https://github.com/JannieSA"
+  },
+  "description": "Practical Claude Code skills for creators: clip streams into Shorts, set up Python, and more.",
+  "plugins": [
+    {
+      "name": "clip-studio",
+      "source": "./Clip-Studio",
+      "description": "Turn YouTube and Twitch streams into vertical Shorts, TikToks and Reels by talking to Claude: clips, captions, swear beeps and uploads."
+    },
+    {
+      "name": "python-setup",
+      "source": "./python-setup",
+      "description": "Makes sure a proper, system-wide Python is installed on Mac or Windows, for any skill that needs it."
+    }
+  ]
+}

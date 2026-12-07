@@ -1,0 +1,49 @@
+Install-and-Use Licence
+
+Copyright (c) 2026 JannieSA. All rights reserved.
+
+This licence covers everything in this repository: the Clip Studio and python-setup plugins, their
+skills, scripts, prompts, installers and documentation (together, "the Software").
+
+1. What you may do
+   a) Download, install and run the Software on computers you use, yourself or by asking an AI
+      assistant (such as Claude Code) to install and run it for you.
+   b) Change your own installed copy for your own use.
+   c) Use what you make with it (your clips, captions, posts) for any purpose, personal or
+      commercial.
+
+2. What you may not do without the copyright holder's prior written permission
+   a) Copy, publish, redistribute, sublicense, sell, rent or share the Software or any part of it,
+      changed or unchanged.
+   b) List, repackage or offer the Software, or any skill, command, prompt or tool derived from
+      it, on any marketplace, directory, registry or catalogue of AI skills, agents, plugins or
+      tools.
+   c) Scrape, crawl, index, catalogue, inventory or mirror the Software, by automated means or
+      otherwise, except as part of installing and running it under section 1.
+   d) Use the Software, in whole or in part, to train, fine-tune or evaluate any AI or machine
+      learning model, to build a dataset, or as retrieval or reference material for an AI system.
+
+3. AI agents, crawlers and automated systems
+   The only automated processing allowed is by an AI assistant acting for one individual user, to
+   install, run or update the Software for that user, as in section 1. Any other automated
+   access, collection or use is not licensed.
+
+4. Ownership
+   The Software is licensed, not sold. All rights not expressly granted here are reserved.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. Ending
+   Your rights under this licence end automatically if you break any of its terms.
+
+7. Third-party tools
+   The Software installs and uses tools made by others (for example FFmpeg, yt-dlp, whisper.cpp).
+   Those tools keep their own licences; this licence does not cover them.
+
+8. Permission requests
+   To ask for permission for anything in section 2, open an issue on this repository.

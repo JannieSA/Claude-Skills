@@ -1,0 +1,25 @@
+{
+  "name": "clip-studio",
+  "version": "1.0.0",
+  "description": "Turn YouTube and Twitch streams into vertical Shorts, TikToks and Reels by talking to Claude. Finds the best moments, crops 9:16, builds rough edits in FilmCraft, adds captions and swear beeps, and uploads to YouTube, TikTok and Instagram.",
+  "author": {
+    "name": "JannieSA",
+    "url": "https://github.com/JannieSA"
+  },
+  "homepage": "https://github.com/JannieSA/Claude-Skills/tree/main/Clip-Studio",
+  "repository": "https://github.com/JannieSA/Claude-Skills",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "video",
+    "clips",
+    "shorts",
+    "tiktok",
+    "reels",
+    "youtube",
+    "twitch",
+    "ffmpeg",
+    "filmcraft",
+    "captions",
+    "social-media"
+  ]
+}
