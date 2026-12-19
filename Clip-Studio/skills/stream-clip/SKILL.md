@@ -55,8 +55,21 @@ videos/<YYYY-MM-DD>_<Clip-Title>/            e.g. videos/2026-11-30_Best-Fan-Que
   media/src_<h-mm-ss>_to_<h-mm-ss>.mp4       the source sections the clip uses
 ```
 - Date = the stream's date (`upload_date`). Clip-Title = the topic of the clip as you pitched it, Title-Case-With-Hyphens. **Never use the stream's own title.**
+- **Pitch titles that pass community guidelines from the start.** The title becomes the folder, the post sheet and the upload title. No kill/killed, dead/died, murder, shoot, gun, blood, drugs, self-harm or unmasked swears. Name the setup, not the violent outcome: "I Tried To Save The Furry", not "I Killed The Furry", which got flagged. See social-post, step 1.4.
 - **Nothing else goes in the folder.** Transcripts, captions, indexes, chat, test renders and baselines go in a temporary/scratch folder.
-- **Export only when the user asks.** The export is then the only extra file: `<Clip-Title>_9x16_608x1080.mp4` (or `_16x9_1080p.mp4`).
+- **Export only when the user asks.** The export comes with one more file, so the extras are:
+  - `<Clip-Title>_9x16_608x1080.mp4` (or `_9x16_1080x1920.mp4` for a final upload, or `_16x9_1080p.mp4`).
+  - `<Clip-Title>.md`, the post sheet. It holds:
+    - the video file and its format
+    - game and source (stream number and date)
+    - "What happens" (2–4 sentences of context, using the user's actual lines)
+    - title and description/caption
+    - hashtags from social-post's `post_text.py`, signature tags last
+    - per-platform layout and notes (thumbnail moment, "don't change the hashtags")
+
+  **The post sheet's wording must pass community guidelines** (social-post step 1.4). This covers the title, "What happens", the caption and the hashtags. Run `post_text.py` and clear every WARNING it prints. Describe events in soft words: "the furry didn't make it", not "dies"; quote swears masked (S***, F***). Add a "Guidelines check" line to the sheet's notes saying it was checked, and naming any word the user chose to keep.
+
+  Write the post sheet with every export, and update it when the clip changes. It is what an uploader (the user, or a bot picking the folder up from Drive) reads. Keep personal details and viewers' usernames out of it.
 - Keep the working folder tidy. Send deletions to the Recycle Bin / Trash, never permanent deletes.
 - With FilmCraft installed, build the clip as a rough edit in the editor (see the **filmcraft** skill) and save it. Without it, render with FFmpeg (section 5) and show the user before saving anything as final.
 
@@ -167,9 +180,9 @@ Encode: `-c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -
 ## Alternate layouts (only if asked)
 - **Camera overlay (gaming, the preferred "with camera" layout):** gameplay fills the 608x1080 centre crop, and the facecam sits small and centred at the top.
   1. Find the camera **video inside its frame**: zoom on the box with a fine grid (`crop` around it, `scale=2x:flags=neighbor,drawgrid=w=20:h=20`). Crop inside the border and above any name tag or banner, so no frame graphics show: `CW:CH:CX:CY`.
-  2. `[0:v]split[g][c];[g]crop=608:1080:656:0[base];[c]crop=CW:CH:CX:CY,scale=370:-2[pip];[base][pip]overlay=x=(W-w)/2:y=14` (370 wide ≈ 61% of the frame width). It covers the top centre of the game HUD, which is fine.
+  2. `[0:v]split[g][c];[g]crop=608:1080:656:0[base];[c]crop=CW:CH:CX:CY,scale=370:-2[pip];[base][pip]overlay=x=(W-w)/2:y=51` (370 wide ≈ 61% of the frame width). It sits 51 px down (not at the very top) so the front-camera island on phones does not cover the face (user, 12 Dec 2026). It covers the top centre of the game HUD, which is fine.
   3. Full-screen camera scenes (outro) get no overlay.
-  4. **In an editor (FilmCraft), keep camera and gameplay on separate video tracks** so each can be adjusted: gameplay on V1 (section files cropped to 608x1080), the camera on V2 (its own section files, the camera crop only, positioned at the top centre), plus a soft drop shadow under the camera. Only bake the two together for a finished FFmpeg render.
+  4. **In an editor (FilmCraft), keep camera and gameplay on separate video tracks** so each can be adjusted: gameplay on V1 (section files cropped to 608x1080), the camera on V2 (its own section files, the camera crop only, at Motion position [304,145] with the padded camera file, i.e. 37 px lower than the old [304,108], clear of the phone camera island), plus a soft drop shadow under the camera. **The shadow needs room:** FilmCraft clips it to the clip's own frame, so make the camera files ProRes 4444 with a transparent border (`format=yuva444p10le,pad=iw+60:ih+60:30:30:color=black@0`, `-c:v prores_ks -profile:v 4`), then Drop Shadow at distance 12, softness 18, opacity 90 (the defaults of 5/0/50 are invisible). Only bake the two together for a finished FFmpeg render.
 - **Stacked (facecam above, gameplay below)**, only if asked:
   1. Find the camera box as above (inside the frame, no name tag): `CW:CH:CX:CY`.
   2. Camera on top: `crop=CW:CH:CX:CY,scale=608:-2`.

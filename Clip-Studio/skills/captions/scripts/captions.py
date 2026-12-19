@@ -15,7 +15,7 @@ Options:
   --pos top|bottom --margin 0.18    placement (fraction of height from that edge)
   --size 0.046 --font Montserrat    font size (fraction of height) and font
   --width 608 --height 1080 --fps 60
-  --fc-track 2 --fc-baseline 272 --fc-size 46   FilmCraft: video track index and text baseline y
+  --fc-track 2 --fc-baseline 309 --fc-size 46   FilmCraft: video track index and text baseline y
 """
 import argparse, difflib, json, os, re, sys
 
@@ -229,7 +229,7 @@ def main():
     ap.add_argument("--size", type=float, default=0.046); ap.add_argument("--font", default="Montserrat")
     ap.add_argument("--width", type=int, default=608); ap.add_argument("--height", type=int, default=1080)
     ap.add_argument("--fps", type=int, default=60)
-    ap.add_argument("--fc-track", type=int, default=2); ap.add_argument("--fc-baseline", type=int, default=272)
+    ap.add_argument("--fc-track", type=int, default=2); ap.add_argument("--fc-baseline", type=int, default=309)
     ap.add_argument("--fc-size", type=int, default=46)
     a = ap.parse_args()
     out = a.inputs[-1]

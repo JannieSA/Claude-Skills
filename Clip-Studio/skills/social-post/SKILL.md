@@ -22,8 +22,21 @@ Part of the Clip Studio set: the last step after stream-clip / filmcraft / censo
    If it's missing, ask the user for their own always-on hashtags once and save them there.
 2. `python "${CLAUDE_SKILL_DIR}/scripts/post_text.py" --title "<clip title + 1 emoji>" --game <game tag, e.g. gtavi> --hook "<one punchy line>" --json <scratch>/post.json`
    - Order: **the game's tag first**, then the default tags, any `--tags` extras, and **the signature tags last**. YouTube shows the first three hashtags above the title, so the topical ones lead.
+   - **The YouTube Shorts title also carries the first three topical tags** (game + defaults), e.g. `Lucia Got Launched 🚗💨 #gtavi #gamerfails #funnymoments`. The script adds them; YouTube wants them in the title as well as the description. The bare title (under 60 characters) is still what TikTok and Instagram use.
    - Keep it to about 5 hashtags. More looks spammy and Instagram caps the number per post.
 3. Title = the clip's pitched title, Title Case, one emoji at most, under 60 characters so it isn't cut off on phones. The hook = one line in the streamer's voice: what happens, not a spoiler of the punchline.
+4. **Stay inside community guidelines.** YouTube and TikTok read titles, captions, hashtags and thumbnails automatically. Violent or graphic words there get a clip flagged, age-limited or shown to fewer people, **even when it's obviously a game**. Real example: "I Killed The Furry" was flagged; renamed "I Tried To Save The Furry", it was fine.
+   - **Keep out of the title, hook, caption and hashtags:**
+     - kill/killed, murder, dead/die/died, death, shoot/shot, gun, blood, stab, bomb, terror, hostage, kidnap, massacre;
+     - drugs;
+     - suicide or self-harm (never, not even as a joke);
+     - unmasked swears;
+     - slurs, and jokes aimed at a real group of people.
+   - **Tell the setup, not the violent outcome:** "I Tried To Save The Furry", "The Getaway Didn't Go To Plan", "Lucia Got Launched". The irony makes a better hook anyway.
+   - `post_text.py` prints a **WARNING** line for risky words, with a safer idea. Never ignore one: rewrite, or show the user and let them decide.
+   - **Thumbnails and the first frames** count too: no gore, weapon close-ups or a body as the cover frame. Pick a funny or action moment.
+   - **The clip itself:** swears stay beeped and masked in captions. Real-world violence, real people's names and viewers' usernames stay out.
+   - On YouTube, mark the "altered or synthetic content" box No for game footage (it isn't); "made for kids" is No.
 
 ## 2. The file
 - The finished export: `videos/<date>_<Clip-Title>/<Clip-Title>_9x16_608x1080.mp4` (H.264, AAC, 9:16, under 90 s).
